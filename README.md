@@ -244,10 +244,6 @@ Private real-time rooms for your people: live presence, photo and voice moments,
 </p>
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ankit-majumderxd&theme=tokyo-night&hide_border=true&area=true" alt="Contribution activity graph" />
-</p>
-
-<p align="center">
   <img src="https://img.shields.io/github/stars/ankit-majumderxd?style=for-the-badge&logo=github&label=TOTAL%20STARS&color=70A5FD" alt="Total stars" />
   <img src="https://img.shields.io/github/followers/ankit-majumderxd?style=for-the-badge&logo=github&label=FOLLOWERS&color=302b63" alt="Followers" />
 </p>
