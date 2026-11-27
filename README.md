@@ -14,6 +14,10 @@
   <img src="https://komarev.com/ghpvc/?username=ankit-majumderxd&label=PROFILE+VIEWS&color=302b63&style=for-the-badge" alt="Profile views" />
 </p>
 
+<p align="center">
+  <img src="./assets/terminal.svg" alt="Animated terminal: whoami, projects, roles and a deploy" width="100%" />
+</p>
+
 ---
 
 ## `$ whoami`
@@ -246,6 +250,17 @@ Private real-time rooms for your people: live presence, photo and voice moments,
 <p align="center">
   <img src="https://img.shields.io/github/stars/ankit-majumderxd?style=for-the-badge&logo=github&label=TOTAL%20STARS&color=70A5FD" alt="Total stars" />
   <img src="https://img.shields.io/github/followers/ankit-majumderxd?style=for-the-badge&logo=github&label=FOLLOWERS&color=302b63" alt="Followers" />
+</p>
+
+---
+
+## 🏙️ Contribution Skyline
+
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Ankit-MajumderXD/Ankit-MajumderXD/main/profile-3d-contrib/profile-night-rainbow.svg" />
+    <img src="https://raw.githubusercontent.com/Ankit-MajumderXD/Ankit-MajumderXD/main/profile-3d-contrib/profile-green-animate.svg" alt="3D contribution skyline" width="100%" />
+  </picture>
 </p>
 
 ---
