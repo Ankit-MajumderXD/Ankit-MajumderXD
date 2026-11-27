@@ -1,0 +1,8 @@
+git clone https://github.com/Ankit-MajumderXD/Ankit-MajumderXD.git
+cd Ankit-MajumderXD
+mkdir -p assets
+cp ~/Downloads/terminal.svg assets/terminal.svg
+cp ~/Downloads/README.md README.md
+git add assets/terminal.svg README.md
+git commit -m "Add animated terminal"
+git push
