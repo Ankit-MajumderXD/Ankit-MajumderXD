@@ -1,8 +1,28 @@
-git clone https://github.com/Ankit-MajumderXD/Ankit-MajumderXD.git
-cd Ankit-MajumderXD
-mkdir -p assets
-cp ~/Downloads/terminal.svg assets/terminal.svg
-cp ~/Downloads/README.md README.md
-git add assets/terminal.svg README.md
-git commit -m "Add animated terminal"
-git push
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="442" viewBox="0 0 820 442" role="img" aria-label="Terminal: whoami, projects, roles and a deploy animation for Ankit Majumder">
+<defs><clipPath id="c1"><rect x="60.2" y="54" height="23" width="0"><animate attributeName="width" from="0" to="59.8" begin="0.60s" dur="0.33s" fill="freeze"/></rect></clipPath><clipPath id="c2"><rect x="60.2" y="106" height="23" width="0"><animate attributeName="width" from="0" to="145.2" begin="1.80s" dur="0.88s" fill="freeze"/></rect></clipPath><clipPath id="c3"><rect x="60.2" y="250" height="23" width="0"><animate attributeName="width" from="0" to="119.6" begin="4.03s" dur="0.71s" fill="freeze"/></rect></clipPath><clipPath id="c4"><rect x="60.2" y="348" height="23" width="0"><animate attributeName="width" from="0" to="162.3" begin="5.86s" dur="0.99s" fill="freeze"/></rect></clipPath></defs>
+<style>text{font-family:SFMono-Regular,Menlo,Consolas,"Liberation Mono","DejaVu Sans Mono",monospace;font-size:14px;white-space:pre}</style>
+<rect x="1" y="1" width="818" height="440" rx="12" fill="#1a1b26" stroke="#2f334d"/>
+<path d="M1 13a12 12 0 0 1 12-12h794a12 12 0 0 1 12 12v23H1z" fill="#16161e"/>
+<circle cx="22" cy="19" r="6" fill="#f7768e"/><circle cx="42" cy="19" r="6" fill="#e0af68"/><circle cx="62" cy="19" r="6" fill="#9ece6a"/>
+<text x="410.0" y="24" text-anchor="middle" fill="#565f89" style="font-size:12px">ankit@epcet: ~ — zsh</text>
+<g opacity="0"><text x="28" y="70" fill="#9ece6a" font-weight="700">➜</text><text x="45.1" y="70" fill="#7dcfff">~</text><set attributeName="opacity" to="1" begin="0.30s" fill="freeze"/></g>
+<text x="62.2" y="70" fill="#c0caf5" clip-path="url(#c1)">whoami</text>
+<g opacity="0"><text x="28.0" y="93" fill="#c0caf5" font-weight="700">Ankit Majumder</text><text x="156.1" y="93" fill="#565f89">· AI engineer · agentic systems · full-stack · Bangalore</text><set attributeName="opacity" to="1" begin="1.28s" fill="freeze"/></g>
+<g opacity="0"><text x="28" y="122" fill="#9ece6a" font-weight="700">➜</text><text x="45.1" y="122" fill="#7dcfff">~</text><set attributeName="opacity" to="1" begin="1.50s" fill="freeze"/></g>
+<text x="62.2" y="122" fill="#c0caf5" clip-path="url(#c2)">ankit --projects</text>
+<g opacity="0"><text x="28.0" y="145" fill="#7dcfff" font-weight="700">SENTILE</text><text x="139.0" y="145" fill="#9ece6a">●</text><text x="156.1" y="145" fill="#9ece6a">working prototype</text><text x="318.4" y="145" fill="#565f89">world models · embodied AI</text><set attributeName="opacity" to="1" begin="3.03s" fill="freeze"/></g>
+<g opacity="0"><text x="28.0" y="168" fill="#7dcfff" font-weight="700">CampusFish</text><text x="139.0" y="168" fill="#9ece6a">●</text><text x="156.1" y="168" fill="#9ece6a">working demo</text><text x="318.4" y="168" fill="#565f89">TinyFish Hackathon 2026</text><set attributeName="opacity" to="1" begin="3.15s" fill="freeze"/></g>
+<g opacity="0"><text x="28.0" y="191" fill="#7dcfff" font-weight="700">Chai Time</text><text x="139.0" y="191" fill="#9ece6a">●</text><text x="156.1" y="191" fill="#9ece6a">shipped</text><text x="318.4" y="191" fill="#565f89">SpacetimeDB World Tour 2026</text><set attributeName="opacity" to="1" begin="3.27s" fill="freeze"/></g>
+<g opacity="0"><text x="28.0" y="214" fill="#7dcfff" font-weight="700">TALUS</text><text x="139.0" y="214" fill="#e0af68">●</text><text x="156.1" y="214" fill="#e0af68">building</text><text x="318.4" y="214" fill="#565f89">lunar terrain + rover safety agent</text><set attributeName="opacity" to="1" begin="3.39s" fill="freeze"/></g>
+<g opacity="0"><text x="28.0" y="237" fill="#7dcfff" font-weight="700">CodeCampus</text><text x="139.0" y="237" fill="#e0af68">●</text><text x="156.1" y="237" fill="#e0af68">building</text><text x="318.4" y="237" fill="#565f89">coding + assessment platform</text><set attributeName="opacity" to="1" begin="3.51s" fill="freeze"/></g>
+<g opacity="0"><text x="28" y="266" fill="#9ece6a" font-weight="700">➜</text><text x="45.1" y="266" fill="#7dcfff">~</text><set attributeName="opacity" to="1" begin="3.73s" fill="freeze"/></g>
+<text x="62.2" y="266" fill="#c0caf5" clip-path="url(#c3)">ankit --roles</text>
+<g opacity="0"><text x="28.0" y="289" fill="#bb9af7">AWS Student Builder Group</text><text x="250.0" y="289" fill="#c0caf5">Technical Lead</text><text x="403.8" y="289" fill="#bb9af7">Google Student Ambassador</text><set attributeName="opacity" to="1" begin="5.10s" fill="freeze"/></g>
+<g opacity="0"><text x="28.0" y="312" fill="#bb9af7">HackerRank</text><text x="121.9" y="312" fill="#c0caf5">Campus Crew Lead</text><text x="275.7" y="312" fill="#bb9af7">Unstop</text><text x="335.4" y="312" fill="#c0caf5">Campus Champion</text><set attributeName="opacity" to="1" begin="5.22s" fill="freeze"/></g>
+<g opacity="0"><text x="28.0" y="335" fill="#bb9af7">Microsoft</text><text x="113.4" y="335" fill="#c0caf5">Student Ambassador</text><text x="275.7" y="335" fill="#bb9af7">NVIDIA</text><text x="335.4" y="335" fill="#c0caf5">6G Developer Program</text><set attributeName="opacity" to="1" begin="5.34s" fill="freeze"/></g>
+<g opacity="0"><text x="28" y="364" fill="#9ece6a" font-weight="700">➜</text><text x="45.1" y="364" fill="#7dcfff">~</text><set attributeName="opacity" to="1" begin="5.56s" fill="freeze"/></g>
+<text x="62.2" y="364" fill="#c0caf5" clip-path="url(#c4)">./ship --next-idea</text>
+<g opacity="0"><text x="28" y="387" fill="#565f89">[</text><text x="294.7" y="387" fill="#565f89">]</text><rect x="38.5" y="376" height="12" rx="2" width="0" fill="#7aa2f7"><animate attributeName="width" from="0" to="252.2" begin="7.20s" dur="2.2s" fill="freeze" calcMode="spline" keyTimes="0;1" keySplines="0.4 0 0.2 1"/></rect><set attributeName="opacity" to="1" begin="7.20s" fill="freeze"/></g>
+<g opacity="0"><text x="311.8" y="387" fill="#9ece6a" font-weight="700">✓ deployed</text><text x="405.8" y="387" fill="#565f89">— coming soon to a hackathon near you</text><set attributeName="opacity" to="1" begin="9.50s" fill="freeze"/></g>
+<g opacity="0"><text x="28" y="416" fill="#9ece6a" font-weight="700">➜</text><text x="45.1" y="416" fill="#7dcfff">~</text><rect x="62.2" y="403" width="8.5" height="16" fill="#c0caf5"><animate attributeName="opacity" values="1;1;0;0" keyTimes="0;0.5;0.5;1" dur="1.1s" repeatCount="indefinite"/></rect><set attributeName="opacity" to="1" begin="9.90s" fill="freeze"/></g>
+</svg>
