@@ -281,3 +281,5 @@ Open to **internships, open-source, research collaborations and hackathon teams*
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer" alt="footer" />
 </p>
+
+<p align="center"><sub>© 2026 Ankit Majumder · All rights reserved</sub></p>
