@@ -186,10 +186,10 @@ Private real-time rooms for your people: live presence, photo and voice moments,
 
 <p align="center">
   <a href="https://github.com/Ankit-MajumderXD/CampusFish">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Ankit-MajumderXD&repo=CampusFish&theme=tokyonight&hide_border=true" alt="CampusFish" />
+    <img width="48%" src="./profile/pin-campusfish.svg" alt="CampusFish" />
   </a>
   <a href="https://github.com/Ankit-MajumderXD/Chai-time">
-    <img width="48%" src="https://github-readme-stats.vercel.app/api/pin/?username=Ankit-MajumderXD&repo=Chai-time&theme=tokyonight&hide_border=true" alt="Chai Time" />
+    <img width="48%" src="./profile/pin-chai-time.svg" alt="Chai Time" />
   </a>
 </p>
 
@@ -235,8 +235,8 @@ Private real-time rooms for your people: live presence, photo and voice moments,
 ## 📊 GitHub Analytics
 
 <p align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=ankit-majumderxd&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github&include_all_commits=true" alt="GitHub stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ankit-majumderxd&layout=compact&theme=tokyonight&hide_border=true&langs_count=8" alt="Top languages" />
+  <img width="49%" src="./profile/stats.svg" alt="GitHub stats" />
+  <img width="49%" src="./profile/top-langs.svg" alt="Top languages" />
 </p>
 
 <p align="center">
